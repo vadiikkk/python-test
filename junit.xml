@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="5" skipped="0" tests="5" time="0.058" timestamp="2026-05-12T02:00:58.536657+03:00" hostname="Vadim_Volovik"><testcase classname="tests.test_calculator" name="test_add" time="0.001"><failure message="NotImplementedError: Сложение не реализовано">calc = &lt;calculator.Calculator object at 0x0000016E76582000&gt;
+
+&gt;   ???
+
+C:\Users\vadik\Diploma\DemoCodeTasks\PythonTask\Test\tests\test_calculator.py:11: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;calculator.Calculator object at 0x0000016E76582000&gt;, a = 2, b = 3
+
+    def add(self, a: float, b: float) -&gt; float:
+        """Возвращает сумму a и b."""
+        # TODO: реализуйте сложение
+&gt;       raise NotImplementedError("Сложение не реализовано");
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       NotImplementedError: Сложение не реализовано
+
+calculator.py:7: NotImplementedError</failure></testcase><testcase classname="tests.test_calculator" name="test_subtract" time="0.000"><failure message="NotImplementedError: Вычитание не реализовано">calc = &lt;calculator.Calculator object at 0x0000016E76582930&gt;
+
+&gt;   ???
+
+C:\Users\vadik\Diploma\DemoCodeTasks\PythonTask\Test\tests\test_calculator.py:15: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;calculator.Calculator object at 0x0000016E76582930&gt;, a = 10, b = 4
+
+    def subtract(self, a: float, b: float) -&gt; float:
+        """Возвращает разность a и b."""
+        # TODO: реализуйте вычитание
+&gt;       raise NotImplementedError("Вычитание не реализовано");
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       NotImplementedError: Вычитание не реализовано
+
+calculator.py:12: NotImplementedError</failure></testcase><testcase classname="tests.test_calculator" name="test_multiply" time="0.000"><failure message="NotImplementedError: Умножение не реализовано">calc = &lt;calculator.Calculator object at 0x0000016E76581FA0&gt;
+
+&gt;   ???
+
+C:\Users\vadik\Diploma\DemoCodeTasks\PythonTask\Test\tests\test_calculator.py:19: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;calculator.Calculator object at 0x0000016E76581FA0&gt;, a = 3, b = 7
+
+    def multiply(self, a: float, b: float) -&gt; float:
+        """Возвращает произведение a и b."""
+        # TODO: реализуйте умножение
+&gt;       raise NotImplementedError("Умножение не реализовано");
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       NotImplementedError: Умножение не реализовано
+
+calculator.py:17: NotImplementedError</failure></testcase><testcase classname="tests.test_calculator" name="test_divide" time="0.000"><failure message="NotImplementedError: Деление на ноль не реализовано">calc = &lt;calculator.Calculator object at 0x0000016E765813A0&gt;
+
+&gt;   ???
+
+C:\Users\vadik\Diploma\DemoCodeTasks\PythonTask\Test\tests\test_calculator.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;calculator.Calculator object at 0x0000016E765813A0&gt;, a = 20, b = 5
+
+    def divide(self, a: float, b: float) -&gt; float:
+        """Возвращает частное a и b.
+    
+        Raises:
+            ValueError: если b равно нулю.
+        """
+        # TODO: реализуйте деление
+        # Не забудьте обработать деление на ноль
+&gt;       raise NotImplementedError("Деление на ноль не реализовано");
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       NotImplementedError: Деление на ноль не реализовано
+
+calculator.py:27: NotImplementedError</failure></testcase><testcase classname="tests.test_calculator" name="test_divide_by_zero" time="0.000"><failure message="NotImplementedError: Деление на ноль не реализовано">calc = &lt;calculator.Calculator object at 0x0000016E76583B90&gt;
+
+&gt;   ???
+
+C:\Users\vadik\Diploma\DemoCodeTasks\PythonTask\Test\tests\test_calculator.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;calculator.Calculator object at 0x0000016E76583B90&gt;, a = 1, b = 0
+
+    def divide(self, a: float, b: float) -&gt; float:
+        """Возвращает частное a и b.
+    
+        Raises:
+            ValueError: если b равно нулю.
+        """
+        # TODO: реализуйте деление
+        # Не забудьте обработать деление на ноль
+&gt;       raise NotImplementedError("Деление на ноль не реализовано");
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       NotImplementedError: Деление на ноль не реализовано
+
+calculator.py:27: NotImplementedError</failure></testcase></testsuite></testsuites>
